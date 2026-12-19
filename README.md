@@ -9,6 +9,11 @@ Desktop application built in Python for exploring Spotify listening history, cal
 - **Fast Search:** Normalized search ignoring Polish diacritics, spaces, and punctuation.
 - **Timelapse Generator (MP4):** Renders animated bar chart races, line charts, and "days at #1" charts in 4 time-step presets.
 
+## Getting Your Data (Extended Streaming History)
+1. Go to your Spotify Privacy Settings and request **Extended streaming history** (note: Spotify usually takes a few days to prepare the archive).
+2. Once ready, download and extract the JSON files.
+3. Place the exported files / database input into the project folder (as expected by `app.py`), install dependencies from `requirements.txt`, and run the app.
+
 ## Requirements
 - Python 3.10+
 - `customtkinter`, `matplotlib`, `numpy`
