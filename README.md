@@ -20,4 +20,9 @@ The app reads a local SQLite database with three tables:
 - `utwory` (`spotify_track_uri`, `artysta_id`, `tytul`, `dlugosc_ms`)
 - `artysci` (`id`, `nazwa`)
 
+## Roadmap
+- [ ] Dynamically detect the start date from the database instead of hardcoding `2021-01-01`.
+- [ ] Add English language support (UI labels, chart titles, and date formatting).
+- [ ] Split the main script into separate modules (`data`, `timelapse`, `ui`).
+
 *(Personal database files and generated videos are excluded via `.gitignore`.)*
